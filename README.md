@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 I'm Dani, welcome to my page.
-- 🌱 I’m currently learning [text link with title](https://svelte.dev/ "Svelte/Svelte-kit") and [text link with title](https://angular.dev/ "Angular")
+- 🌱 I’m currently learning [Svelte/Svelte-kit](https://svelte.dev/ "Svelte/Svelte-kit") and [Angular](https://angular.dev/ "Angular")
